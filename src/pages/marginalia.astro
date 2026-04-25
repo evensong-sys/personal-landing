@@ -1,0 +1,69 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import { getCollection } from "astro:content";
+
+const entries = await getCollection("marginalia");
+console.log(entries);
+---
+
+<BaseLayout 
+  subpage={true}
+  title="Marginalia | Evensong"
+  description="Annotations from the edge of the page">
+
+  <Header />
+
+  <div class="panel">
+    <div class="archive-header">
+      <div class="line"></div>
+      <h2>Marginalia</h2>
+      <div class="line"></div>
+    </div>
+
+    <p class="archive-sub">
+      <span>✧ Annotations from the edge of the page ✧</span>
+    </p>
+
+    {
+  entries.map((entry) => (
+    <a href={`/marginalia/${entry.id}/`} class="marginalia-card">
+
+      <div class="fragment-mark">
+        {entry.data.sigil || "✶"}
+      </div>
+
+      <div class="card-content">
+        <div class="fragment-id">
+          {entry.data.fragment}
+        </div>
+
+        <div class="entry-title">
+          {entry.data.title}
+        </div>
+
+        <div class="entry-date">
+          {entry.data.date.toLocaleDateString("en-US", {
+            month: "long",
+            year: "numeric"
+          })}
+        </div>
+
+        <p class="entry-excerpt">
+          {entry.data.excerpt}
+        </p>
+
+        <span class="fragment-read">
+          Read fragment →
+        </span>
+
+      </div>
+
+    </a>
+  ))
+}
+    <div class="footer-divider">
+      <img src="/moon.png" alt="divider" />
+    </div>
+  </div>
+</BaseLayout>

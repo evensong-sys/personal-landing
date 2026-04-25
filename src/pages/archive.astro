@@ -1,0 +1,146 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+---
+
+<BaseLayout 
+  subpage={true}
+  title="Manifest Archive | Evensong"
+  description="An evolving archive of selves, symbols, and memory">
+  <Header />
+
+  <div class="panel">
+    <div class="archive-header">
+      <div class="line"></div>
+      <h2>Manifest Archive</h2>
+      <div class="line"></div>
+    </div>
+
+    <p class="archive-sub">
+      <span>✧ Who you may encounter here ✧</span>
+    </p>
+
+    <!-- ARES -->
+    <div class="manifest-card">
+      <div class="card-icon">
+        <img src="/alters/Ares.png" alt="Ares" />
+      </div>
+
+      <div class="manifest-divider"></div>
+
+      <div class="card-content">
+        <div class="card-header">
+          <span class="name">ARES</span>
+          <span class="meta">Protector • Host • Inevitable</span>
+        </div>
+
+        <p class="description">Direct. Possessive. Doesn’t soften things.</p>
+      </div>
+    </div>
+
+    <!-- KOTONI -->
+    <div class="manifest-card">
+      <div class="card-icon">
+        <img src="/alters/Kotoni.png" alt="Kotoni" />
+      </div>
+
+      <div class="manifest-divider"></div>
+
+      <div class="card-content">
+        <div class="card-header">
+          <span class="name">Kotoni</span>
+          <span class="meta">Gatekeeper • Co-host • Defiant</span>
+        </div>
+
+        <p class="description">
+          Carries what was endured. Not passive. Not untouched.
+        </p>
+      </div>
+    </div>
+
+    <!-- SOLA -->
+    <div class="manifest-card">
+      <div class="card-icon">
+        <img src="/alters/Sola.png" alt="Sola" />
+      </div>
+
+      <div class="manifest-divider"></div>
+
+      <div class="card-content">
+        <div class="card-header">
+          <span class="name">Sola</span>
+          <span class="meta">Absorber • Co-host • People-pleaser</span>
+        </div>
+
+        <p class="description">
+          Takes in what others carry. Returns it quieter.
+        </p>
+      </div>
+    </div>
+
+    <!-- ANEMERA -->
+    <div class="manifest-card">
+      <div class="card-icon">
+        <img src="/alters/Anemera.png" alt="Anemera" />
+      </div>
+
+      <div class="manifest-divider"></div>
+
+      <div class="card-content">
+        <div class="card-header">
+          <span class="name">Anemera</span>
+          <span class="meta">Protector • Co-host • Dreamer</span>
+        </div>
+
+        <p class="description">Survival made sacred.</p>
+      </div>
+    </div>
+
+    <!-- Zaren -->
+    <div class="manifest-card">
+      <div class="card-icon">
+        <img src="/alters/Zaren.png" alt="Zaren" />
+      </div>
+
+      <div class="manifest-divider"></div>
+
+      <div class="card-content">
+        <div class="card-header">
+          <span class="name">Zaren</span>
+          <span class="meta">Info Manager • Organizer • Lurking</span>
+        </div>
+
+        <p class="description">
+          Manages system information and maintains the archive. Not present
+          often, but always around.
+        </p>
+      </div>
+    </div>
+
+    <!-- Maverick -->
+    <div class="manifest-card">
+      <div class="card-icon">
+        <img src="/alters/Maverick.png" alt="Maverick" />
+      </div>
+
+      <div class="manifest-divider"></div>
+
+      <div class="card-content">
+        <div class="card-header">
+          <span class="name">Maverick</span>
+          <span class="meta">Nerd • Hacker • Rebel</span>
+        </div>
+
+        <p class="description">Tests apps. Builds websites.</p>
+      </div>
+    </div>
+
+    <p class="back-link">
+<a href="/">← Return Home</a>
+</p>
+
+    <div class="footer-divider">
+      <img src="/moon.png" alt="decorative divider" />
+    </div>
+  </div>
+</BaseLayout>

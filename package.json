@@ -1,5 +1,5 @@
 {
-  "name": "personal-landing",
+  "name": "evensong-system-landing-page",
   "type": "module",
   "version": "0.0.1",
   "engines": {
@@ -12,6 +12,7 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.2",
     "astro": "^6.1.9"
   }
 }

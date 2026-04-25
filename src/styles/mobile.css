@@ -1,0 +1,423 @@
+/* =========================
+   MOBILE / TABLET
+========================= */
+
+@media (max-width: 800px){
+
+body{
+  overflow-x:hidden;
+}
+
+.corner{
+  display:none;
+}
+
+
+/* =========================
+   INDEX HERO
+========================= */
+
+body:not(.subpage) .hero{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+
+  width:92%;
+  margin:18px auto 18px;
+  padding:12px 12px 0;
+
+  gap:10px;
+}
+
+body:not(.subpage) .avatar-wrap{
+  position:relative;
+  top:0;
+  left:0;
+
+  width:180px;
+  margin:0 auto 6px;
+}
+
+body:not(.subpage) .avatar-wrap img{
+  width:180px;
+  max-width:100%;
+  height:auto;
+}
+
+body:not(.subpage) .hero-text{
+  margin:0;
+  max-width:340px;
+}
+
+body:not(.subpage) .star-divider{
+  width:220px;
+  margin:0 auto 10px;
+}
+
+body:not(.subpage) h1{
+  font-size:1.45rem;
+  line-height:1.08;
+}
+
+body:not(.subpage) .tagline{
+  font-size:.9rem;
+}
+
+body:not(.subpage) p{
+  font-size:.92rem;
+  line-height:1.5;
+}
+
+
+/* =========================
+   SUBPAGE HERO
+========================= */
+
+/* SUBPAGE HERO */
+
+.subpage .hero{
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+
+ width:100%;
+ max-width:none;
+
+ margin:10px auto 12px;
+ padding:0;
+
+ text-align:center;
+}
+
+.subpage .hero-text{
+ width:100%;
+ margin:0 auto;
+ text-align:center;
+}
+
+.subpage .avatar-wrap{
+ display:none;
+}
+
+.subpage .star-divider{
+ display:block;
+ width:145px;
+ margin:0 auto 8px;
+}
+
+.subpage h1{
+ font-size:1rem;
+ line-height:1.05;
+ text-align:center;
+}
+
+.subpage .tagline{
+ font-size:.68rem;
+ text-align:center;
+}
+
+.subpage .hero p{
+ display:none;
+}
+
+/* =========================
+PANELS (mobile)
+========================= */
+
+.panel{
+  width:94%;
+  margin:18px auto 50px;
+  padding:34px 24px;
+}
+
+/* archive + marginalia cards breathe */
+.manifest-card{
+  grid-template-columns:56px 1px 1fr;
+  gap:16px;
+  padding:18px 18px;
+}
+
+.marginalia-card{
+  grid-template-columns:28px 1fr;
+  gap:14px;
+  padding:20px 0;
+}
+
+
+/* =========================
+READING PAGES
+========================= */
+
+.fragment-page{
+  width:94%;
+  max-width:620px;
+
+  margin:20px auto 60px;
+  padding:46px 32px 42px;
+}
+
+.fragment-sigil{
+ font-size:1.8rem;
+ margin-bottom:16px;
+}
+
+.fragment-label{
+ font-size:.66rem;
+ margin-bottom:16px;
+}
+
+.fragment-title{
+ font-size:1.55rem;
+ margin-bottom:12px;
+}
+
+.fragment-date{
+ margin-bottom:30px;
+}
+
+.fragment-body{
+ font-size:1rem;
+ line-height:1.9;
+ max-width:30ch;
+}
+
+.fragment-body p{
+ margin:1.35rem 0;
+}
+
+.fragment-body p:first-of-type::first-letter{
+ font-size:2.6rem;
+}
+
+.back-link{
+ margin-top:34px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.link,
+.support a{
+  font-size:.92rem;
+  padding:10px 12px;
+}
+
+.support{
+  flex-direction:column;
+  gap:8px;
+}
+
+
+/* =========================
+   MANIFEST
+========================= */
+
+.manifest-card{
+  grid-template-columns:56px 1px 1fr;
+  gap:14px;
+  padding:14px 16px;
+}
+
+.card-icon img{
+  width:56px;
+  height:56px;
+}
+
+
+/* =========================
+   MARGINALIA
+========================= */
+
+.marginalia-card{
+  grid-template-columns:24px 1fr;
+  gap:12px;
+  padding:14px 0;
+}
+
+.fragment-mark{
+  font-size:1rem;
+}
+
+.entry-title{
+  font-size:.98rem;
+}
+
+.entry-date{
+  font-size:.72rem;
+}
+
+.entry-excerpt{
+  margin-left:.6rem;
+}
+
+
+/* =========================
+   SINGLE FRAGMENTS
+========================= */
+
+.fragment-sigil{
+  font-size:1.45rem;
+}
+
+.fragment-label{
+  font-size:.6rem;
+}
+
+.fragment-title{
+  font-size:1.15rem;
+}
+
+.fragment-date{
+  margin-bottom:20px;
+}
+
+.fragment-body{
+  font-size:.95rem;
+  line-height:1.7;
+}
+
+.fragment-body p:first-of-type::first-letter{
+  font-size:2rem;
+}
+
+.back-link{
+  margin-top:22px;
+}
+
+
+/* section dividers shorter */
+.section-title{
+ width:100%;
+ max-width:100%;
+
+ display:flex;
+ justify-content:center;
+ align-items:center;
+
+ margin:24px auto 18px;
+ padding:0;
+
+ text-align:center;
+}
+
+.section-title span{
+ flex:0 0 auto;
+}
+
+.section-title::before,
+.section-title::after{
+ content:"";
+ flex:0 1 42px;   /* equal fixed lines */
+}
+
+/* =========================
+   ARCHIVE PAGE
+========================= */
+
+.archive-header h2{
+ font-size:1.15rem;
+}
+
+}
+
+/* =========================
+   MEDIUM PHONES
+========================= */
+
+@media (max-width:700px){
+
+.panel{
+ width:96%;
+ padding:20px 14px;
+}
+
+.archive-header h2{
+ font-size:1rem;
+ letter-spacing:1px;
+}
+
+.archive-header{
+ gap:10px;
+}
+
+.archive-header .line{
+ opacity:.55;
+ max-width:70px;
+}
+
+.manifest-card{
+ grid-template-columns:44px 1px 1fr;
+ gap:12px;
+
+ padding:12px 14px;
+ border-radius:10px;
+}
+
+.card-icon img{
+ width:42px;
+ height:42px;
+}
+
+.card-header .name{
+ font-size:.95rem;
+}
+
+.card-header .meta{
+ font-size:.68rem;
+}
+
+.description{
+ font-size:.85rem;
+ line-height:1.4;
+}
+
+.manifest-divider{
+ height:52px;
+}
+
+}
+
+/* =========================
+   SMALL PHONES
+========================= */
+
+@media (max-width:560px){
+
+body:not(.subpage) .avatar-wrap{
+  display:none;
+}
+
+body:not(.subpage) .star-divider{
+  width:160px;
+}
+
+body:not(.subpage) h1{
+  font-size:1.1rem;
+}
+
+body:not(.subpage) p{
+  display:none;
+}
+
+.subpage .star-divider{
+  width:150px;
+}
+
+.section-title::before,
+.section-title::after{
+ max-width:34px;
+}
+
+.section-title span{
+ font-size:.74rem;
+}
+
+.panel,
+.fragment-page{
+  padding:18px 14px;
+}
+
+}

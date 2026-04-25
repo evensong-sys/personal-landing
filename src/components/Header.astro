@@ -1,0 +1,22 @@
+---
+const { small = false } = Astro.props;
+---
+
+<div class={`hero ${small ? "small" : ""}`}>
+  <div class="avatar-wrap">
+    <img src="/favicon.png" class="avatar" />
+  </div>
+
+  <div class="hero-text">
+    <img src="/star.png" class="star-divider" />
+
+    <h1>Evensong / System ☆彡</h1>
+
+    <p class="tagline">Plural • builder • structure-focused</p>
+
+    <p class="intro">
+      We build, organize, and explore systems—both internal and external. This
+      space connects our work, tools, and ongoing projects.
+    </p>
+  </div>
+</div>

@@ -1,17 +1,60 @@
 ---
-
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout 
+  title="Evensong / System"
+  description="Annotations, archives, and thresholds.">
+  <Header />
+
+  <div class="panel">
+    <a href="/hub" class="link">
+      <span class="label">System Resource Hub</span>
+      <span class="icon">✧</span>
+    </a>
+
+    <div class="support">
+      <a href="https://ko-fi.com/systemresourcehub">Ko-fi</a>
+      <a href="https://liberapay.com/SystemResourceHub/">Liberapay</a>
+    </div>
+
+    <div class="section-title"><span>ABOUT</span></div>
+    <p>
+      We’re a plural system, meaning multiple identities share one life and
+      collaborate day-to-day. You may notice shifts in tone or perspective
+      depending on who’s present.
+    </p>
+
+    <div class="section-title"><span>CURRENT FOCUS</span></div>
+    <ul>
+      <li>Resource hub for systems</li>
+      <li>Tool testing and comparisons</li>
+      <li>Long-term homesteading + nursery work</li>
+    </ul>
+
+    <div class="section-title"><span>INTERACTION</span></div>
+    <p>Just respond to whoever is present—no need to overthink it.</p>
+
+    <div class="archive-entry">
+  <a href="/archive" class="link link--ghost">
+    <span class="icon">✧</span>
+    <span class="label">Enter Archive</span>
+    <span class="icon">✧</span>
+  </a>
+
+  <a href="/marginalia" class="link link--ghost">
+<span class="icon">✧</span>
+    <span class="label">Enter Marginalia</span>
+    <span class="icon">✧</span>
+</a>
+
+</div>
+
+    <div class="footer">Structured. Intentional. Evolving.</div>
+
+    <div class="footer-divider">
+      <img src="/moon.png" alt="decorative divider" />
+    </div>
+  </div>
+</BaseLayout>
